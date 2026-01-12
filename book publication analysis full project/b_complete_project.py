@@ -143,7 +143,7 @@ plt.scatter(df["publishedYear"], df["pageCount"], color="darkgreen", s=20)
 plt.xlabel("published year",color="b", size=15)  # Label for the x-axis
 plt.ylabel("page count",color="b", size=15)  # Label for the y-axis
 plt.title("published year vs page count", color="m", size=15)  # Title for the chart
-plt.show()  # Display the plot
+
 
 
 #Data Visualization and insights(combo)
